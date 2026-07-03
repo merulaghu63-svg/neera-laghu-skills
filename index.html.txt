@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neera Laghu Skills Building</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #1abc9c, #16a085);
+      color: #fff;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+    nav {
+      background: #2c3e50;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #fff;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s ease;
+    }
+    nav a:hover {
+      background: #1abc9c;
+      border-radius: 4px;
+    }
+    .hero {
+      padding: 2.5rem;
+      text-align: center;
+      background: #ecf0f1;
+    }
+    .hero h2 {
+      color: #2c3e50;
+      font-size: 2rem;
+    }
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      padding: 2rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin: 1rem;
+      padding: 1.5rem;
+      flex: 1 1 300px;
+      max-width: 400px;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      color: #16a085;
+      margin-bottom: 1rem;
+    }
+    .card ul {
+      list-style: none;
+      padding: 0;
+    }
+    .card ul li {
+      background: #f9f9f9;
+      margin: 0.5rem 0;
+      padding: 0.5rem;
+      border-left: 4px solid #1abc9c;
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      .content {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Neera Laghu Skills Building</h1>
+  </header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Programs</a>
+    <a href="#">Workshops</a>
+    <a href="#">Contact</a>
+  </nav>
+  <section class="hero">
+    <h2>Empowering Through Skills</h2>
+    <p>We believe in building practical skills that prepare individuals for real-world opportunities.</p>
+  </section>
+  <section class="content">
+    <div class="card">
+      <h3>Technical Skills</h3>
+      <p>Learn coding, web development, and digital tools to thrive in today’s tech-driven world.</p>
+      <ul>
+        <li>HTML, CSS & JavaScript</li>
+        <li>Python & Data Science</li>
+        <li>Web Development Projects</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Soft Skills</h3>
+      <p>Develop communication, teamwork, and leadership abilities to succeed in any career path.</p>
+      <ul>
+        <li>Effective Communication</li>
+        <li>Team Collaboration</li>
+        <li>Leadership Training</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Workshops & Training</h3>
+      <p>Join interactive sessions designed to enhance creativity, problem-solving, and innovation.</p>
+      <ul>
+        <li>Creative Thinking Labs</li>
+        <li>Problem-Solving Challenges</li>
+        <li>Innovation Bootcamps</li>
+      </ul>
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2026 Neera Laghu Skills Building | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
